@@ -7,19 +7,39 @@ Conky themes
     <img src="img/Blue_Clock.png" alt="Blue Clock Theme" width="300">
 </p>
 
-## Installing guide
+## Installation guide
 
-### Directory
-To install a theme go to your config directory, may be:
-`/home/user/.config/conky` or `/etc/conky/conky.conf`
+### Install a theme
+Download the theme into your Conky config directory:
 
-### Backup existing config (if needed)
-Use the comand
+```bash
+wget -P ~/.config/conky https://raw.githubusercontent.com/Qwerty3341/Conker/refs/heads/main/blue_clock.conf
+```
+
+Then run it:
+
+```bash
+conky -c ~/.config/conky/blue_clock.conf
+```
+
+### Set as default theme (optional)
+This replaces your current `conky.conf`.
+
+Go to your config directory:
+
+```bash
+cd ~/.config/conky
+```
+
+Back up your existing config, if you have one:
 
 ```bash
 cp conky.conf conky.conf.backup
 ```
 
-### Install a theme
+Copy the theme over it and start Conky:
+
 ```bash
+cp blue_clock.conf conky.conf
+conky
 ```
